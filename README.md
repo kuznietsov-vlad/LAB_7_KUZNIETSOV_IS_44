@@ -18,4 +18,4 @@ npm start
 
 Сторінка відкриється на http://localhost:3000
 
-Картинки товарів: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (Microsoft, MIT).
+Фото товарів: [Fruits-360](https://github.com/fruits-360/fruits-360-original-size), автор Mihai Oltean, ліцензія [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Фото зменшені й трохи освітлені.

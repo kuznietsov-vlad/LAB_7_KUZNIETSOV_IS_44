@@ -5,7 +5,7 @@ function GoodsCard(props) {
         <div className="card">
             <img src={props.image} alt={props.name} />
             <h3>{props.name}</h3>
-            <p>Ціна: {props.price} грн</p>
+            <p>Ціна: {props.price} грн/кг</p>
         </div>
     );
 }

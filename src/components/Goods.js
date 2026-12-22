@@ -2,12 +2,12 @@ import React from "react";
 import GoodsCard from "./GoodsCard";
 
 const goods = [
-    { id: 1, name: "Боксерські рукавиці", price: 1450, image: "img/gloves.png" },
-    { id: 2, name: "Гітара", price: 4200, image: "img/guitar.png" },
-    { id: 3, name: "Навушники", price: 1999, image: "img/headphones.png" },
-    { id: 4, name: "Рюкзак", price: 1300, image: "img/backpack.png" },
-    { id: 5, name: "Келих для мартіні", price: 180, image: "img/glass.png" },
-    { id: 6, name: "Сковорідка", price: 650, image: "img/pan.png" }
+    { id: 1, name: "Яблуко", price: 45, image: "img/apple.jpg" },
+    { id: 2, name: "Груша", price: 90, image: "img/pear.jpg" },
+    { id: 3, name: "Банан", price: 65, image: "img/banana.jpg" },
+    { id: 4, name: "Апельсин", price: 75, image: "img/orange.jpg" },
+    { id: 5, name: "Авокадо", price: 190, image: "img/avocado.jpg" },
+    { id: 6, name: "Полуниця", price: 220, image: "img/strawberry.jpg" }
 ];
 
 function Goods() {
